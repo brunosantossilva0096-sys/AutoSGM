@@ -1,0 +1,26 @@
+2026-03-04 10:41:33,346 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 10:41:35,367 - INFO - EasyOCR inicializado com sucesso
+2026-03-04 10:41:35,367 - WARNING - Arquivo de mapeamento não encontrado: sgm_field_mapping.json
+2026-03-04 10:41:35,367 - INFO - Módulo SGM Custom Automation inicializado
+2026-03-04 10:41:35,375 - INFO - Banco de dados inicializado
+2026-03-04 10:41:35,376 - INFO - Sistema SGM OCR Custom Automation inicializado
+2026-03-04 10:55:47,992 - INFO - Mapeamento de campos carregado: 7 campos
+2026-03-04 11:03:41,874 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 11:03:44,844 - INFO - EasyOCR inicializado com sucesso
+2026-03-04 11:03:44,845 - INFO - Mapeamento de campos carregado: 7 campos (sgm_field_mapping.json)
+2026-03-04 11:03:44,846 - INFO - Módulo SGM Custom Automation inicializado
+2026-03-04 11:03:44,847 - INFO - Banco de dados inicializado
+2026-03-04 11:03:44,848 - INFO - Sistema SGM OCR Custom Automation inicializado
+2026-03-04 11:05:09,114 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 11:05:11,258 - INFO - EasyOCR inicializado com sucesso
+2026-03-04 11:05:11,259 - INFO - Mapeamento de campos carregado: 7 campos (sgm_field_mapping.json)
+2026-03-04 11:05:11,259 - INFO - Módulo SGM Custom Automation inicializado
+2026-03-04 11:05:11,261 - INFO - Banco de dados inicializado
+2026-03-04 11:05:11,262 - INFO - Sistema SGM OCR Custom Automation inicializado
+2026-03-04 11:07:27,358 - INFO - Mapeamento de campos carregado: 1 campos (sgm_field_mapping.json)
+2026-03-04 11:08:43,323 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 11:08:45,297 - INFO - EasyOCR inicializado com sucesso
+2026-03-04 11:08:45,298 - INFO - Mapeamento de campos carregado: 1 campos (sgm_field_mapping.json)
+2026-03-04 11:08:45,298 - INFO - Módulo SGM Custom Automation inicializado
+2026-03-04 11:08:45,299 - INFO - Banco de dados inicializado
+2026-03-04 11:08:45,300 - INFO - Sistema SGM OCR Custom Automation inicializado

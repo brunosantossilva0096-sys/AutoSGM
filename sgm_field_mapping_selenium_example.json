@@ -1,0 +1,35 @@
+{
+  "nome": {
+    "x": 400,
+    "y": 200,
+    "type": "click",
+    "method": "center",
+    "points_count": 150,
+    "duration": "10",
+    "interval": "100",
+    "tested": false,
+    "created_at": "2025-03-04T10:30:00"
+  },
+  "cpf": {
+    "x": 400,
+    "y": 250,
+    "type": "click",
+    "method": "stable",
+    "points_count": 200,
+    "duration": "10",
+    "interval": "100",
+    "tested": false,
+    "created_at": "2025-03-04T10:31:00"
+  },
+  "data_nascimento": {
+    "x": 400,
+    "y": 300,
+    "type": "click",
+    "method": "area",
+    "points_count": 180,
+    "duration": "10",
+    "interval": "100",
+    "tested": false,
+    "created_at": "2025-03-04T10:32:00"
+  }
+}

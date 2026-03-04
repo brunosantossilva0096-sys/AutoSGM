@@ -1,0 +1,26 @@
+{
+  "nome_paciente": {
+    "x": 400,
+    "y": 200,
+    "type": "click",
+    "description": "Campo para nome completo do paciente"
+  },
+  "data_nascimento": {
+    "x": 400,
+    "y": 250,
+    "type": "click",
+    "description": "Campo para data de nascimento"
+  },
+  "data_atendimento": {
+    "x": 400,
+    "y": 300,
+    "type": "click",
+    "description": "Campo para data do atendimento"
+  },
+  "ultrassom": {
+    "x": 400,
+    "y": 350,
+    "type": "click",
+    "description": "Campo para nome do profissional de ultrassom"
+  }
+}

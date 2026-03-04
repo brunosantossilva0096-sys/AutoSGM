@@ -1,0 +1,13 @@
+pyautogui>=0.9.54
+pywinauto>=0.6.8
+pandas>=2.2.0
+openpyxl>=3.1.0
+customtkinter>=5.2.0
+pillow>=10.0.0
+python-dateutil>=2.8.0
+pytesseract>=0.3.10
+opencv-python>=4.8.0
+pywin32>=306
+numpy>=1.26.0
+configparser
+easyocr>=1.7.0

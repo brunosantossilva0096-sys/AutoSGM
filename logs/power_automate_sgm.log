@@ -1,0 +1,74 @@
+2026-03-04 13:06:57,563 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:07:00,757 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:07:00,758 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:07:03,380 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:07:03,391 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 13:07:03,391 - INFO - Automação SGM Médica inicializada
+2026-03-04 13:07:03,401 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:07:06,100 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:07:06,102 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:07:08,795 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:07:08,796 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 13:07:08,796 - INFO - Automação SGM Médica inicializada
+2026-03-04 13:07:08,799 - INFO - Tesseract configurado para processamento médico
+2026-03-04 13:07:08,800 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:07:11,494 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:07:11,495 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 13:07:11,495 - INFO - Automação SGM Médica inicializada
+2026-03-04 13:25:43,758 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:25:45,682 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:25:45,683 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:25:47,610 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:25:47,611 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 13:25:47,612 - INFO - Automação SGM Médica inicializada
+2026-03-04 13:27:35,243 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:27:37,773 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:27:37,774 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:27:40,437 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:27:40,438 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 13:27:40,439 - INFO - Automação SGM Médica inicializada
+2026-03-04 13:40:06,957 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:40:09,527 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:40:09,529 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:40:11,815 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:40:14,417 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:40:14,419 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 13:40:14,419 - INFO - Automação SGM Médica inicializada
+2026-03-04 13:40:14,805 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:40:14,806 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:40:17,891 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:40:17,892 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 13:40:17,892 - INFO - Automação SGM Médica inicializada
+2026-03-04 13:40:17,893 - INFO - 🔄 Executando: Teste Imagem
+2026-03-04 13:40:17,893 - INFO - 🖼️ Lendo imagem: paciente1.jpg
+2026-03-04 13:40:18,005 - INFO - ✅ Concluído: Teste Imagem
+2026-03-04 13:40:18,017 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:40:20,833 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:40:20,833 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:41:13,600 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:41:13,601 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 13:41:13,601 - INFO - Automação SGM Médica inicializada
+2026-03-04 13:41:13,602 - INFO - 🔄 Executando: Teste OCR
+2026-03-04 13:41:13,602 - INFO - 🏥 Extraindo dados médicos de: paciente1.jpg
+2026-03-04 13:41:13,603 - INFO - Processando documento médico: test_images_medical/paciente1.jpg
+2026-03-04 13:41:13,691 - INFO - Imagem médica pré-processada com sucesso
+2026-03-04 13:41:18,034 - INFO - Dados médicos extraídos: ['texto_completo']
+2026-03-04 13:41:18,035 - INFO - ✅ Concluído: Teste OCR
+2026-03-04 13:43:18,092 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:43:20,057 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:43:20,058 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:43:22,010 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:43:22,011 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 13:43:22,011 - INFO - Automação SGM Médica inicializada
+2026-03-04 13:44:23,704 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:44:25,586 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:44:25,587 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 13:44:27,484 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 13:44:27,485 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 13:44:27,485 - INFO - Automação SGM Médica inicializada
+2026-03-04 16:33:27,265 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 16:33:30,067 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 16:33:30,068 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 16:33:32,144 - INFO - EasyOCR inicializado para processamento médico
+2026-03-04 16:33:32,146 - INFO - Mapeamento médico carregado: 4 campos
+2026-03-04 16:33:32,146 - INFO - Automação SGM Médica inicializada

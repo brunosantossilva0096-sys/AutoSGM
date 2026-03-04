@@ -1,0 +1,6 @@
+nome,cpf,rg,data_nascimento,endereco,telefone,email
+João Silva,123.456.789-00,MG-12.345.678,15/03/1985,Rua das Flores, 123 - Centro,(31)99999-9999,joao.silva@email.com
+Maria Santos,456.789.123-00,MG-23.456.789,22/07/1990,Avenida Brasil, 456 - Bairro Nova,(31)88888-8888,maria.santos@email.com
+Pedro Costa,789.123.456-00,MG-34.567.890,10/11/1988,Rua Verde, 789 - Jardim Primavera,(31)77777-7777,pedro.costa@email.com
+Ana Oliveira,321.654.987-00,MG-45.678.901,05/02/1992,Alameda dos Ipês, 321 - Vila Rica,(31)66666-6666,ana.oliveira@email.com
+Carlos Ferreira,654.987.321-00,MG-56.789.012,18/09/1987,Rua do Comércio, 654 - Centro,(31)55555-5555,carlos.ferreira@email.com

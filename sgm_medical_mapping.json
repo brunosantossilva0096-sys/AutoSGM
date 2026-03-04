@@ -1,0 +1,22 @@
+{
+  "nome_paciente": {
+    "x": 400,
+    "y": 200,
+    "type": "click"
+  },
+  "data_nascimento": {
+    "x": 400,
+    "y": 250,
+    "type": "click"
+  },
+  "data_atendimento": {
+    "x": 400,
+    "y": 300,
+    "type": "click"
+  },
+  "ultrassom": {
+    "x": 400,
+    "y": 350,
+    "type": "click"
+  }
+}

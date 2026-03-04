@@ -1,0 +1,13 @@
+{
+  "CADASTRO": {
+    "x": 909,
+    "y": 424,
+    "type": "click",
+    "method": "center",
+    "points_count": 125,
+    "duration": "60",
+    "interval": "100",
+    "tested": false,
+    "created_at": "2026-03-04T11:06:59.523079"
+  }
+}

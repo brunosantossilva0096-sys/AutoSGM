@@ -1,0 +1,6 @@
+2026-03-04 11:11:29,669 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 11:11:32,579 - INFO - EasyOCR inicializado com sucesso
+2026-03-04 11:11:32,580 - INFO - Mapeamento de campos carregado: 1 campos (sgm_field_mapping.json)
+2026-03-04 11:11:32,581 - INFO - Módulo SGM Custom Automation inicializado
+2026-03-04 11:11:32,583 - INFO - Banco de dados inicializado
+2026-03-04 11:11:32,584 - INFO - Sistema SGM OCR Custom Automation inicializado

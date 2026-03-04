@@ -1,0 +1,14 @@
+2026-03-04 10:26:47,084 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 10:26:47,089 - WARNING - Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+2026-03-04 10:26:55,354 - INFO - Download complete
+2026-03-04 10:26:55,355 - WARNING - Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+2026-03-04 10:26:57,156 - INFO - Download complete.
+2026-03-04 10:26:59,655 - INFO - EasyOCR inicializado com sucesso
+2026-03-04 10:26:59,655 - INFO - Módulo SGM Automator inicializado
+2026-03-04 10:26:59,682 - INFO - Banco de dados inicializado
+2026-03-04 10:26:59,684 - INFO - Sistema SGM OCR Automation inicializado
+2026-03-04 10:29:45,115 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 10:29:47,330 - INFO - EasyOCR inicializado com sucesso
+2026-03-04 10:29:47,331 - INFO - Módulo SGM Automator inicializado
+2026-03-04 10:29:47,333 - INFO - Banco de dados inicializado
+2026-03-04 10:29:47,334 - INFO - Sistema SGM OCR Automation inicializado

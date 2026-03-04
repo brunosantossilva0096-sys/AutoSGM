@@ -1,0 +1,51 @@
+{
+  "nome": {
+    "x": 400,
+    "y": 200,
+    "type": "click",
+    "tested": false,
+    "created_at": "2025-03-04T10:30:00"
+  },
+  "cpf": {
+    "x": 400,
+    "y": 250,
+    "type": "click",
+    "tested": false,
+    "created_at": "2025-03-04T10:30:00"
+  },
+  "rg": {
+    "x": 400,
+    "y": 300,
+    "type": "click",
+    "tested": false,
+    "created_at": "2025-03-04T10:30:00"
+  },
+  "data_nascimento": {
+    "x": 400,
+    "y": 350,
+    "type": "click",
+    "tested": false,
+    "created_at": "2025-03-04T10:30:00"
+  },
+  "endereco": {
+    "x": 400,
+    "y": 400,
+    "type": "click",
+    "tested": false,
+    "created_at": "2025-03-04T10:30:00"
+  },
+  "telefone": {
+    "x": 400,
+    "y": 450,
+    "type": "click",
+    "tested": false,
+    "created_at": "2025-03-04T10:30:00"
+  },
+  "email": {
+    "x": 400,
+    "y": 500,
+    "type": "click",
+    "tested": false,
+    "created_at": "2025-03-04T10:30:00"
+  }
+}

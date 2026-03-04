@@ -1,0 +1,129 @@
+{
+  "id": "demo_flow_medical",
+  "name": "Fluxo Médico Completo - Demo",
+  "description": "Fluxo completo de processamento médico Power Automate Style",
+  "created_at": "2025-03-04T13:00:00",
+  "nodes": [
+    {
+      "id": "node_manual",
+      "type": "manual",
+      "name": "Iniciar Manualmente",
+      "x": 400,
+      "y": 100,
+      "config": {
+        "icon": "🔔"
+      }
+    },
+    {
+      "id": "node_read_image",
+      "type": "read_image",
+      "name": "Ler Imagem Médica",
+      "x": 400,
+      "y": 250,
+      "config": {
+        "icon": "🖼️",
+        "source": "folder",
+        "path": "test_images_medical"
+      }
+    },
+    {
+      "id": "node_extract",
+      "type": "extract_medical",
+      "name": "Extrair Dados Médicos",
+      "x": 400,
+      "y": 400,
+      "config": {
+        "icon": "🏥",
+        "extract_nome_paciente": true,
+        "extract_data_nascimento": true,
+        "extract_data_atendimento": true,
+        "extract_ultrassom": true,
+        "ocr_engine": "easyocr"
+      }
+    },
+    {
+      "id": "node_validate",
+      "type": "validate_data",
+      "name": "Validar Dados",
+      "x": 400,
+      "y": 550,
+      "config": {
+        "icon": "📝"
+      }
+    },
+    {
+      "id": "node_connect",
+      "type": "connect_sgm",
+      "name": "Conectar SGM",
+      "x": 400,
+      "y": 700,
+      "config": {
+        "icon": "🔗",
+        "window_title": "SGM - Sistema de Gestão Municipal"
+      }
+    },
+    {
+      "id": "node_fill",
+      "type": "fill_form",
+      "name": "Preencher Formulário",
+      "x": 400,
+      "y": 850,
+      "config": {
+        "icon": "📝",
+        "mapping_file": "sgm_medical_mapping.json"
+      }
+    },
+    {
+      "id": "node_save",
+      "type": "save_registration",
+      "name": "Salvar Cadastro",
+      "x": 400,
+      "y": 1000,
+      "config": {
+        "icon": "💾"
+      }
+    },
+    {
+      "id": "node_notify",
+      "type": "notify",
+      "name": "Notificar Sucesso",
+      "x": 400,
+      "y": 1150,
+      "config": {
+        "icon": "📧",
+        "type": "log",
+        "message": "Processamento médico concluído com sucesso!"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "node_manual",
+      "to": "node_read_image"
+    },
+    {
+      "from": "node_read_image",
+      "to": "node_extract"
+    },
+    {
+      "from": "node_extract",
+      "to": "node_validate"
+    },
+    {
+      "from": "node_validate",
+      "to": "node_connect"
+    },
+    {
+      "from": "node_connect",
+      "to": "node_fill"
+    },
+    {
+      "from": "node_fill",
+      "to": "node_save"
+    },
+    {
+      "from": "node_save",
+      "to": "node_notify"
+    }
+  ]
+}
